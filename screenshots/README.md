@@ -17,4 +17,4 @@ All from the Defender portal on Dec 29, 2026. The browser address bar is cropped
 | 11-alert2-related-events.png | Second alert's related events: the rule's own query output |
 | 12-incident2-auto-closed.png | Incident 2 auto-closed by System, assigned to me, classification still Not set |
 
-Before adding more, block out: tenant ID and domain, object IDs, alert IDs, correlation IDs, IP addresses, personal email and billing details.
+Before publishing, I blocked out anything that identifies my tenant or me: the tenant ID and domain, object and alert IDs, and IP addresses. I used solid boxes rather than blur, because blurred text can sometimes be recovered. Leaked IDs and IPs help an attacker pick a target, so I treat screenshots with the same care as logs.

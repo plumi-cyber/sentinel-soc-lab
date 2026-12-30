@@ -1,0 +1,3 @@
+// The watchlist page showed 0 rows; this returned 2.
+_GetWatchlist('VIPUsers')
+| project SearchKey, LastUpdatedTimeUTC

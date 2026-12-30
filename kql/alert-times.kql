@@ -1,0 +1,6 @@
+// Times Sentinel stores on the alert.
+// Result: StartTime 2:06:25 AM, EndTime 2:04:25 PM, TimeGenerated 2:06:26 PM.
+// EndTime matched the event's arrival time, not the event time.
+SecurityAlert
+| where AlertName has "VIP"
+| project TimeGenerated, StartTime, EndTime, AlertName

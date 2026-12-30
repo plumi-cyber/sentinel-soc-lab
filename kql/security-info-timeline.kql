@@ -1,0 +1,9 @@
+// Security-info changes with event time and arrival time.
+// Result on Dec 29, 2026: vip.test happened 2:00:47 PM, arrived 2:04:24 PM.
+// Deletes later arrived out of order (std.test before vip.test).
+AuditLogs
+| where TimeGenerated > ago(1h)
+| where ActivityDisplayName has "security info"
+| extend Target = tolower(tostring(TargetResources[0].userPrincipalName))
+| project TimeGenerated, Arrived = ingestion_time(), ActivityDisplayName, Target
+| order by TimeGenerated asc

@@ -1,0 +1,6 @@
+// Full AuditLogs timeline by service. Used to find the Core Directory gap.
+// Result on Dec 24, 2026: 16 rows, no Core Directory events on Dec 23.
+AuditLogs
+| where TimeGenerated > ago(48h)
+| project TimeGenerated, LoggedByService, OperationName, Result
+| order by TimeGenerated asc

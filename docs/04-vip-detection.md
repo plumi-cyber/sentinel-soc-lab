@@ -85,3 +85,7 @@ What I found in the incident queue:
 ## Totals
 
 **4 test events, 2 alerts, 2 incidents, 0 alerts on the non-VIP account.**
+
+## Screenshots
+
+Evidence for each step is in [screenshots/](../screenshots/README.md), with identifiers blocked out.

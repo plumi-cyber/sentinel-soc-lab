@@ -6,7 +6,7 @@ I also wrote down what went wrong. Most of what I learned came from the mistakes
 
 > Identifiers are redacted. The tenant appears as `contoso.onmicrosoft.com`. Tenant ID, subscription ID, object IDs, correlation IDs, IP addresses and billing details are removed.
 
-## What I built
+## What I did
 
 | Area | What I did | Details |
 |---|---|---|
@@ -14,11 +14,11 @@ I also wrote down what went wrong. Most of what I learned came from the mistakes
 | Azure Activity logs | Streamed with Azure Policy (DeployIfNotExists) and a managed identity, then traced every caller in the logs | [01-setup](docs/01-setup.md) |
 | Entra ID logs | Licensed Entra ID P2 (Entra Suite trial), connected 7 log types, verified with KQL, found a collection gap | [02-entra-logs](docs/02-entra-logs.md) |
 | Hardening | Turned off user consent to apps (consent phishing) and set up the admin consent workflow | [03-consent-hardening](docs/03-consent-hardening.md) |
-| Detection | NRT rule for authentication method changes on VIP accounts, with a watchlist, positive and negative tests, and triage | [04-vip-detection](docs/04-vip-detection.md) |
+| Detection | Deployed Microsoft's NRT template for authentication method changes on VIP accounts, built the watchlist it depends on, designed positive and negative tests, measured the timings, and triaged the alerts | [04-vip-detection](docs/04-vip-detection.md) |
 
 ## Headline result
 
-Rule: **NRT Authentication Methods Changed for VIP Users** (Microsoft template, MITRE T1098, Persistence).
+Rule: **NRT Authentication Methods Changed for VIP Users**, a Microsoft template (MITRE T1098, Persistence). I didn't write the query. My work was deploying it, giving it the watchlist it needs, and testing whether it really behaves as described.
 
 | Test | Target | On VIP watchlist? | Alert? |
 |---|---|---|---|

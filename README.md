@@ -15,6 +15,7 @@ I also wrote down what went wrong. Most of what I learned came from the mistakes
 | Entra ID logs | Licensed Entra ID P2 (Entra Suite trial), connected 7 log types, verified with KQL, found a collection gap | [02-entra-logs](docs/02-entra-logs.md) |
 | Hardening | Turned off user consent to apps (consent phishing) and set up the admin consent workflow | [03-consent-hardening](docs/03-consent-hardening.md) |
 | Detection | Deployed Microsoft's NRT template for authentication method changes on VIP accounts, built the watchlist it depends on, designed positive and negative tests, measured the timings, and triaged the alerts | [04-vip-detection](docs/04-vip-detection.md) |
+| Automation | Automation rule that assigns and tags every incident from the VIP detection, tested twice and verified row by row in SecurityIncident | [06-automation](docs/06-automation.md) |
 
 ## Headline result
 
@@ -66,4 +67,4 @@ The detection rule is Microsoft's template from the Microsoft Entra ID solution 
 
 ## Status
 
-Work in progress. Next: automation rules and playbooks, then workbooks.
+Work in progress. Done: automation rule (docs/06). Next: playbooks, then Defender for Endpoint on a test device.
